@@ -1,7 +1,9 @@
-# BioJulia Tutorial Notebooks
+# BioJulia Tutorials
 
-* [Pairwise Alignment and Dotplot](Pairwise_Alignment/pairwise_alignment.jl) ([![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/BioJulia/BioTutorials/HEAD?labpath=Pairwise_Alignment%2Fpairwise_alignment.ipynb))
-* [RNA-Seq Coverage](RNASeq_Coverage/rnaseq_coverage.jl) (outdated)
+Browse the [BioJulia tutorials](https://biojulia.dev/BioTutorials/) to learn bioinformatics with Julia.
+
+* The [BioJulia Cookbook](https://biojulia.dev/BioTutorials/cookbook/) covers sequence I/O, [pairwise alignment](https://biojulia.dev/BioTutorials/cookbook/02-alignments/), and BLAST.
+* [Getting Started with Rosalind.info Problems](https://biojulia.dev/BioTutorials/rosalind/) walks through bioinformatics problems using Julia and BioJulia packages.
 
 The programs under this repository are distributed in the public domain unless
 otherwise specified.
